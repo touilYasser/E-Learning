@@ -1,0 +1,16 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Cipher Pol PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "cipher_pol",
+      "Username": "admin",
+      "Password": "cipher_pol_2025",
+      "SSLMode": "prefer",
+      "Comment": "Cipher Pol E-Learning Platform Database"
+    }
+  }
+}
+
